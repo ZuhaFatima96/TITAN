@@ -1,0 +1,4 @@
+H,slice_luts,slice_registers,dsps,bram_tiles,wns_ns,total_power_w,dynamic_power_w
+4,9442,4143,4,2,-6.056,0.155,0.057
+8,15548,6800,8,3.5,-6.586,0.206,0.108
+16,28486,14787,16,5.5,-7.088,0.306,0.208

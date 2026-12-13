@@ -1,0 +1,3 @@
+# Keep shell scripts Unix-style and batch files Windows-style on every machine
+*.sh  text eol=lf
+*.bat text eol=crlf

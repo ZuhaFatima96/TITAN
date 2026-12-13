@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+sim/titan_sim/_fastsim_*.so
+
+# Large files that the scripts rebuild
+sim/out/interp_states.csv
+sim/out/interp_effective_weights.csv
+tb/vec_trained_big/
+tb/vec_mc_big/
+
+# cocotb and Icarus
+tb/sim_build*/
+tb/results.xml
+*.vcd
+*.fst
+
+# Verilator
+tb/verilator/obj_dir*/
+
+# Vivado (copy the reports you want to keep into results/fpga/)
+fpga/out*/
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+webtalk*
+usage_statistics_webtalk.*
+vivado_pid*.zip
+tb/xsim/vectors.txt
+
+# LaTeX (if the paper source is added later)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+cover.tex

@@ -1,0 +1,6 @@
+numpy
+scipy>=1.9      # scipy.optimize.milp (HiGHS) for the exact optimum
+pandas
+pytest
+cocotb>=2.0     # RTL tests, with Icarus Verilog
+pyserial        # fpga/host.py
